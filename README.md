@@ -15,6 +15,6 @@ Kid Heroes Hub, is a gamified educational platform on child rights and child saf
 ## ⚙️ Tech Stack
 - <img src="https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/4X/6/2/f/62f64963b3b8eda573996bdfb646729e818ef77b.png" alt="roblox studio" width="50" height="50"/>
 
-## [🎥 Watch the website presentation here](https://drive.google.com/file/d/1c82r6xhQypbDiLrW6p5TR78Opb8ylKp_/view?usp=drive_link)
+## [🎥 Watch the idea pitch here](https://drive.google.com/file/d/1c82r6xhQypbDiLrW6p5TR78Opb8ylKp_/view?usp=drive_link)
 
 ## [🎮 Watch gameplay here](https://drive.google.com/file/d/124ZCF-eQDoUNcXv_Z-TqSj9PjdL3LBB1/view?usp=drive_link)
